@@ -1,0 +1,442 @@
+{
+  "file_profiles": [
+    {
+      "file": "train_clinical_data.csv",
+      "rows": 2615,
+      "columns": 8,
+      "column_names": "visit_id,patient_id,visit_month,updrs_1,updrs_2,updrs_3,updrs_4,upd23b_clinical_state_on_medication",
+      "fully_duplicated_rows": 0,
+      "memory_mb": 0.39,
+      "null_cells": 2393,
+      "null_cell_pct": 11.439
+    },
+    {
+      "file": "supplemental_clinical_data.csv",
+      "rows": 2223,
+      "columns": 8,
+      "column_names": "visit_id,patient_id,visit_month,updrs_1,updrs_2,updrs_3,updrs_4,upd23b_clinical_state_on_medication",
+      "fully_duplicated_rows": 0,
+      "memory_mb": 0.33,
+      "null_cells": 2461,
+      "null_cell_pct": 13.838
+    },
+    {
+      "file": "train_proteins.csv",
+      "rows": 232741,
+      "columns": 5,
+      "column_names": "visit_id,visit_month,patient_id,UniProt,NPX",
+      "fully_duplicated_rows": 0,
+      "memory_mb": 31.79,
+      "null_cells": 0,
+      "null_cell_pct": 0.0
+    },
+    {
+      "file": "train_peptides.csv",
+      "rows": 981834,
+      "columns": 6,
+      "column_names": "visit_id,visit_month,patient_id,UniProt,Peptide,PeptideAbundance",
+      "fully_duplicated_rows": 0,
+      "memory_mb": 200.52,
+      "null_cells": 0,
+      "null_cell_pct": 0.0
+    },
+    {
+      "file": "test.csv",
+      "rows": 16,
+      "columns": 6,
+      "column_names": "visit_id,visit_month,patient_id,updrs_test,row_id,group_key",
+      "fully_duplicated_rows": 0,
+      "memory_mb": 0.0,
+      "null_cells": 0,
+      "null_cell_pct": 0.0
+    },
+    {
+      "file": "test_proteins.csv",
+      "rows": 453,
+      "columns": 6,
+      "column_names": "visit_id,visit_month,patient_id,UniProt,NPX,group_key",
+      "fully_duplicated_rows": 0,
+      "memory_mb": 0.07,
+      "null_cells": 0,
+      "null_cell_pct": 0.0
+    },
+    {
+      "file": "test_peptides.csv",
+      "rows": 2057,
+      "columns": 7,
+      "column_names": "visit_id,visit_month,patient_id,UniProt,Peptide,PeptideAbundance,group_key",
+      "fully_duplicated_rows": 0,
+      "memory_mb": 0.44,
+      "null_cells": 0,
+      "null_cell_pct": 0.0
+    }
+  ],
+  "key_checks": [
+    {
+      "check": "train_clinical: visit_id",
+      "columns": "visit_id",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 2615,
+      "total_rows": 2615,
+      "is_unique": true
+    },
+    {
+      "check": "train_clinical: patient_id+visit_month",
+      "columns": "patient_id,visit_month",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 2615,
+      "total_rows": 2615,
+      "is_unique": true
+    },
+    {
+      "check": "supplemental_clinical: visit_id",
+      "columns": "visit_id",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 2223,
+      "total_rows": 2223,
+      "is_unique": true
+    },
+    {
+      "check": "train_proteins: visit_id+UniProt",
+      "columns": "visit_id,UniProt",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 232741,
+      "total_rows": 232741,
+      "is_unique": true
+    },
+    {
+      "check": "train_peptides: visit_id+UniProt+Peptide",
+      "columns": "visit_id,UniProt,Peptide",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 981834,
+      "total_rows": 981834,
+      "is_unique": true
+    },
+    {
+      "check": "train_peptides: visit_id+Peptide",
+      "columns": "visit_id,Peptide",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 981834,
+      "total_rows": 981834,
+      "is_unique": true
+    },
+    {
+      "check": "train_proteins: UniProt (expected dup)",
+      "columns": "UniProt",
+      "duplicate_rows": 232741,
+      "distinct_key_combinations": 227,
+      "total_rows": 232741,
+      "is_unique": false
+    },
+    {
+      "check": "test_clinical: row_id",
+      "columns": "row_id",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 16,
+      "total_rows": 16,
+      "is_unique": true
+    },
+    {
+      "check": "test_proteins: visit_id+UniProt",
+      "columns": "visit_id,UniProt",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 453,
+      "total_rows": 453,
+      "is_unique": true
+    },
+    {
+      "check": "test_peptides: visit_id+UniProt+Peptide",
+      "columns": "visit_id,UniProt,Peptide",
+      "duplicate_rows": 0,
+      "distinct_key_combinations": 2057,
+      "total_rows": 2057,
+      "is_unique": true
+    }
+  ],
+  "relationships": [
+    {
+      "check": "train clinical: unique visit_id",
+      "value": 2615,
+      "note": "2615 of 2615 rows"
+    },
+    {
+      "check": "train clinical: unique patient_id",
+      "value": 248,
+      "note": ""
+    },
+    {
+      "check": "train clinical: unique (patient_id, visit_month)",
+      "value": 2615,
+      "note": ""
+    },
+    {
+      "check": "supplemental clinical: unique patient_id",
+      "value": 771,
+      "note": ""
+    },
+    {
+      "check": "patients present in both clinical files",
+      "value": 0,
+      "note": "supplemental data adds patients not in train_clinical when 0"
+    },
+    {
+      "check": "visit_ids present in both clinical files",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "protein patients with clinical record",
+      "value": 248,
+      "note": ""
+    },
+    {
+      "check": "protein patients without clinical record",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "peptide patients without clinical record",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "patients in proteins but not peptides",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "patients in peptides but not proteins",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "visit_ids in protein file",
+      "value": 1113,
+      "note": ""
+    },
+    {
+      "check": "visit_ids in peptide file",
+      "value": 1113,
+      "note": ""
+    },
+    {
+      "check": "clinical visits with protein measurements",
+      "value": 1068,
+      "note": ""
+    },
+    {
+      "check": "clinical visits without protein measurements",
+      "value": 1547,
+      "note": ""
+    },
+    {
+      "check": "protein visits without clinical record",
+      "value": 45,
+      "note": ""
+    },
+    {
+      "check": "protein visits without peptide measurements",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "peptide visits without protein measurements",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "distinct UniProt proteins (protein file)",
+      "value": 227,
+      "note": ""
+    },
+    {
+      "check": "distinct UniProt proteins (peptide file)",
+      "value": 227,
+      "note": "peptide-only proteins are treated as proteins observed via peptides"
+    },
+    {
+      "check": "proteins in peptide file but not protein file",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "peptides per protein (median)",
+      "value": 2.0,
+      "note": ""
+    },
+    {
+      "check": "train_clinical_data.csv: visit_id prefix != patient_id",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "train_clinical_data.csv: visit_id suffix != visit_month",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "train_proteins.csv: visit_id prefix != patient_id",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "train_proteins.csv: visit_id suffix != visit_month",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "train_peptides.csv: visit_id prefix != patient_id",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "train_peptides.csv: visit_id suffix != visit_month",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "protein rows whose visit_month disagrees with clinical",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "duplicate (visit_id, UniProt) in protein file",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "duplicate (visit_id, UniProt, Peptide) in peptide file",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "test clinical: rows",
+      "value": 16,
+      "note": ""
+    },
+    {
+      "check": "test clinical: unique visit_id",
+      "value": 4,
+      "note": ""
+    },
+    {
+      "check": "test clinical: unique patient_id",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "check": "test patients overlapping train clinical",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "test patients overlapping supplemental clinical",
+      "value": 0,
+      "note": ""
+    },
+    {
+      "check": "test protein rows",
+      "value": 453,
+      "note": ""
+    },
+    {
+      "check": "test peptide rows",
+      "value": 2057,
+      "note": ""
+    },
+    {
+      "check": "test protein patients",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "check": "test peptide patients",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "check": "test visits with protein measurements",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "check": "test visits with peptide measurements",
+      "value": 2,
+      "note": ""
+    },
+    {
+      "check": "test rows per target (updrs_test)",
+      "value": "{\"updrs_1\": 4, \"updrs_2\": 4, \"updrs_3\": 4, \"updrs_4\": 4}",
+      "note": ""
+    },
+    {
+      "check": "test group_key values",
+      "value": "[0, 6]",
+      "note": ""
+    }
+  ],
+  "missing_by_file": {
+    "train_clinical": {
+      "updrs_1": 1,
+      "updrs_2": 2,
+      "updrs_3": 25,
+      "updrs_4": 1038,
+      "upd23b_clinical_state_on_medication": 1327
+    },
+    "supplemental_clinical": {
+      "updrs_1": 213,
+      "updrs_2": 214,
+      "updrs_3": 5,
+      "updrs_4": 928,
+      "upd23b_clinical_state_on_medication": 1101
+    },
+    "train_proteins": {},
+    "train_peptides": {},
+    "test_clinical": {},
+    "test_proteins": {},
+    "test_peptides": {}
+  },
+  "clinical_updrs_summary": {
+    "updrs_1": {
+      "min": 0.0,
+      "q1": 3.0,
+      "median": 6.0,
+      "mean": 7.1106,
+      "q3": 10.0,
+      "max": 33.0,
+      "std": 5.526
+    },
+    "updrs_2": {
+      "min": 0.0,
+      "q1": 1.0,
+      "median": 5.0,
+      "mean": 6.7436,
+      "q3": 10.0,
+      "max": 40.0,
+      "std": 6.3232
+    },
+    "updrs_3": {
+      "min": 0.0,
+      "q1": 6.0,
+      "median": 19.0,
+      "mean": 19.4212,
+      "q3": 29.0,
+      "max": 86.0,
+      "std": 15.0003
+    },
+    "updrs_4": {
+      "min": 0.0,
+      "q1": 0.0,
+      "median": 0.0,
+      "mean": 1.8618,
+      "q3": 3.0,
+      "max": 20.0,
+      "std": 3.0221
+    }
+  },
+  "medication_values": {
+    "NaN": 1327,
+    "On": 775,
+    "Off": 513
+  }
+}

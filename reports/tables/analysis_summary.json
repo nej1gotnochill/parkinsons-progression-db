@@ -1,0 +1,481 @@
+{
+  "clinical": {
+    "patients_in_cohort": 248,
+    "visits_in_cohort": 2660,
+    "visits_with_scores": 2588,
+    "patients_with_scores": 248,
+    "visits_without_updrs_1_3_total": 72,
+    "visit_month_range": [
+      0,
+      108
+    ],
+    "updrs_total_1_3": {
+      "n": 2588,
+      "mean": 33.273,
+      "median": 32.0,
+      "min": 0.0,
+      "max": 156.0,
+      "sd": 23.535,
+      "q1": 13.0,
+      "q3": 48.0
+    },
+    "updrs_3": {
+      "n": 2588,
+      "mean": 19.425,
+      "median": 19.0,
+      "min": 0.0,
+      "max": 86.0,
+      "sd": 15.0,
+      "q1": 6.0,
+      "q3": 29.0
+    },
+    "missingness": [
+      {
+        "column": "updrs_1",
+        "visits": 2660,
+        "missing": 46,
+        "missing_pct": 1.73
+      },
+      {
+        "column": "updrs_2",
+        "visits": 2660,
+        "missing": 47,
+        "missing_pct": 1.77
+      },
+      {
+        "column": "updrs_3",
+        "visits": 2660,
+        "missing": 70,
+        "missing_pct": 2.63
+      },
+      {
+        "column": "updrs_4",
+        "visits": 2660,
+        "missing": 1083,
+        "missing_pct": 40.71
+      },
+      {
+        "column": "all four parts",
+        "visits": 2660,
+        "missing": 45,
+        "missing_pct": 1.69
+      }
+    ],
+    "medication_missingness": [
+      {
+        "medication_state": "On",
+        "visits": 767,
+        "patients": 149,
+        "mean_updrs_1_3": 43.692,
+        "median_updrs_1_3": 40.0,
+        "mean_updrs_3": 24.369
+      },
+      {
+        "medication_state": "Off",
+        "visits": 513,
+        "patients": 120,
+        "mean_updrs_1_3": 49.667,
+        "median_updrs_1_3": 47.0,
+        "mean_updrs_3": 30.871
+      },
+      {
+        "medication_state": "Missing",
+        "visits": 1308,
+        "patients": 215,
+        "mean_updrs_1_3": 20.734,
+        "median_updrs_1_3": 14.0,
+        "mean_updrs_3": 12.037
+      }
+    ],
+    "paired_month_changes": [
+      {
+        "start_month": 0,
+        "end_month": 6,
+        "patients": 191,
+        "mean_start": 28.848,
+        "mean_end": 34.403,
+        "mean_change": 5.555,
+        "median_change": 4.0,
+        "q1_change": -1.0,
+        "q3_change": 11.0
+      },
+      {
+        "start_month": 0,
+        "end_month": 12,
+        "patients": 241,
+        "mean_start": 23.909,
+        "mean_end": 27.73,
+        "mean_change": 3.822,
+        "median_change": 2.0,
+        "q1_change": -2.0,
+        "q3_change": 9.0
+      },
+      {
+        "start_month": 0,
+        "end_month": 24,
+        "patients": 239,
+        "mean_start": 23.916,
+        "mean_end": 28.828,
+        "mean_change": 4.912,
+        "median_change": 2.0,
+        "q1_change": -2.0,
+        "q3_change": 10.0
+      }
+    ],
+    "scored_visit_share_pct": 97.29,
+    "patients_with_3plus_visits": 248,
+    "patient_slope_per_month": {
+      "n": 248,
+      "mean": 0.161,
+      "median": 0.077,
+      "min": -0.917,
+      "max": 1.267,
+      "sd": 0.292,
+      "q1": -0.002,
+      "q3": 0.293
+    },
+    "share_of_patients_with_positive_slope_pct": 74.6
+  },
+  "progression": {
+    "summary_table": [
+      {
+        "metric": "patients_with_rate",
+        "value": 248
+      },
+      {
+        "metric": "mean_slope_per_month",
+        "value": 0.16144
+      },
+      {
+        "metric": "median_slope_per_month",
+        "value": 0.07738
+      },
+      {
+        "metric": "sd_slope_per_month",
+        "value": 0.29155
+      },
+      {
+        "metric": "q1_slope_per_month",
+        "value": -0.00154
+      },
+      {
+        "metric": "q3_slope_per_month",
+        "value": 0.29284
+      },
+      {
+        "metric": "mean_slope_per_year",
+        "value": 1.9373
+      },
+      {
+        "metric": "patients_with_negative_slope",
+        "value": 63
+      },
+      {
+        "metric": "share_with_negative_slope_pct",
+        "value": 25.4
+      },
+      {
+        "metric": "median_months_between_visits",
+        "value": 6.0
+      },
+      {
+        "metric": "interval_count",
+        "value": 2340
+      },
+      {
+        "metric": "baseline_updrs_median_faster_group",
+        "value": 27.0
+      },
+      {
+        "metric": "baseline_updrs_median_slower_group",
+        "value": 10.0
+      },
+      {
+        "metric": "mann_whitney_p_baseline_faster_vs_slower",
+        "value": 2.124e-07
+      },
+      {
+        "metric": "rank_biserial_baseline_faster_vs_slower",
+        "value": 0.3811
+      }
+    ],
+    "slope_per_month": {
+      "n": 248,
+      "mean": 0.161,
+      "median": 0.077,
+      "min": -0.917,
+      "max": 1.267,
+      "sd": 0.292,
+      "q1": -0.002,
+      "q3": 0.293
+    },
+    "slope_per_year": {
+      "n": 248,
+      "mean": 1.937,
+      "median": 0.929,
+      "min": -11.0,
+      "max": 15.2,
+      "sd": 3.499,
+      "q1": -0.018,
+      "q3": 3.514
+    },
+    "median_months_between_visits": 6.0,
+    "patients_faster_than_median": 123,
+    "baseline_median_faster": 27.0,
+    "baseline_median_slower": 10.0,
+    "mann_whitney_p": 2.124e-07
+  },
+  "protein": {
+    "protein_rows_with_same_visit_score": 221135,
+    "visits": 1058,
+    "patients": 248,
+    "distinct_proteins": 227,
+    "npx": {
+      "n": 221135,
+      "mean": 2712238.95,
+      "median": 113512.0,
+      "min": 84.608,
+      "max": 613851000.0,
+      "sd": 22241455.787,
+      "q1": 29412.2,
+      "q3": 564010.0
+    },
+    "proteins_tested": 227,
+    "significant_proteins_q05": 127,
+    "significant_proteins_q01": 100,
+    "min_pairs_for_test": 100,
+    "strongest_positive": [
+      {
+        "uniprot_id": "P00738",
+        "spearman_rho": 0.1272,
+        "q_value_bh": 0.000136,
+        "n_pairs": 1056
+      },
+      {
+        "uniprot_id": "P01594",
+        "spearman_rho": 0.1195,
+        "q_value_bh": 0.00352,
+        "n_pairs": 720
+      },
+      {
+        "uniprot_id": "P01876",
+        "spearman_rho": 0.117,
+        "q_value_bh": 0.000473,
+        "n_pairs": 1058
+      }
+    ],
+    "strongest_negative": [
+      {
+        "uniprot_id": "O15240",
+        "spearman_rho": -0.2339,
+        "q_value_bh": 2.94e-12,
+        "n_pairs": 1058
+      },
+      {
+        "uniprot_id": "P13521",
+        "spearman_rho": -0.229,
+        "q_value_bh": 5.04e-12,
+        "n_pairs": 1051
+      },
+      {
+        "uniprot_id": "O00533",
+        "spearman_rho": -0.2278,
+        "q_value_bh": 5.04e-12,
+        "n_pairs": 1057
+      }
+    ],
+    "variability_median_cv_pct": 35.92,
+    "top_variable_proteins": [
+      {
+        "uniprot_id": "P16152",
+        "cv_pct": 118.91,
+        "mean_npx": 232968.5968
+      },
+      {
+        "uniprot_id": "P00738",
+        "cv_pct": 78.69,
+        "mean_npx": 3625209.1299
+      },
+      {
+        "uniprot_id": "P01861",
+        "cv_pct": 75.32,
+        "mean_npx": 77843.2833
+      },
+      {
+        "uniprot_id": "P01877",
+        "cv_pct": 75.18,
+        "mean_npx": 86856.8297
+      },
+      {
+        "uniprot_id": "P98160",
+        "cv_pct": 68.77,
+        "mean_npx": 8308.113
+      }
+    ]
+  },
+  "peptide": {
+    "peptide_rows_with_same_visit_score": 932624,
+    "visits": 1058,
+    "patients": 248,
+    "distinct_peptides": 968,
+    "abundance": {
+      "n": 932624,
+      "mean": 643100.502,
+      "median": 74332.95,
+      "min": 10.998,
+      "max": 178752000.0,
+      "sd": 3377944.184,
+      "q1": 28171.275,
+      "q3": 221414.25
+    },
+    "peptides_tested": 968,
+    "significant_peptides_q05": 429,
+    "significant_peptides_q01": 312,
+    "min_pairs_for_test": 100,
+    "strongest_associations": [
+      {
+        "peptide": "P13521 | ALEYIENLR",
+        "spearman_rho": -0.229,
+        "q_value_bh": 5.52e-11,
+        "n_pairs": 1051
+      },
+      {
+        "peptide": "O15240 | AYQGVAAPFPK",
+        "spearman_rho": -0.2232,
+        "q_value_bh": 9.9e-11,
+        "n_pairs": 1058
+      },
+      {
+        "peptide": "P05060 | GYPGVQAPEDLEWE",
+        "spearman_rho": -0.2167,
+        "q_value_bh": 9.89e-09,
+        "n_pairs": 880
+      },
+      {
+        "peptide": "Q14515 | DQGNQEQDPNISNG",
+        "spearman_rho": -0.2129,
+        "q_value_bh": 1.43e-08,
+        "n_pairs": 888
+      },
+      {
+        "peptide": "O00533 | IEIPSSVQQVPTII",
+        "spearman_rho": -0.2112,
+        "q_value_bh": 4.24e-09,
+        "n_pairs": 994
+      }
+    ],
+    "median_cv_pct": 34.53
+  },
+  "biomarker": {
+    "fdr_threshold": 0.05,
+    "proteins_tested": 227,
+    "proteins_significant": 127,
+    "proteins_expected_false_positives": 11.4,
+    "peptides_tested": 968,
+    "peptides_significant": 429,
+    "peptides_expected_false_positives": 48.4,
+    "total_candidates": 556,
+    "candidates_positive_direction": 61,
+    "candidates_negative_direction": 495,
+    "top_candidates": [
+      {
+        "layer": "protein",
+        "feature": "O15240",
+        "spearman_rho": -0.2339,
+        "q_value_bh": 2.94e-12,
+        "n_pairs": 1058
+      },
+      {
+        "layer": "peptide",
+        "feature": "P13521 | ALEYIENLR",
+        "spearman_rho": -0.229,
+        "q_value_bh": 5.52e-11,
+        "n_pairs": 1051
+      },
+      {
+        "layer": "protein",
+        "feature": "P13521",
+        "spearman_rho": -0.229,
+        "q_value_bh": 5.04e-12,
+        "n_pairs": 1051
+      },
+      {
+        "layer": "protein",
+        "feature": "O00533",
+        "spearman_rho": -0.2278,
+        "q_value_bh": 5.04e-12,
+        "n_pairs": 1057
+      },
+      {
+        "layer": "peptide",
+        "feature": "O15240 | AYQGVAAPFPK",
+        "spearman_rho": -0.2232,
+        "q_value_bh": 9.9e-11,
+        "n_pairs": 1058
+      },
+      {
+        "layer": "protein",
+        "feature": "Q06481",
+        "spearman_rho": -0.2202,
+        "q_value_bh": 3.47e-11,
+        "n_pairs": 1036
+      },
+      {
+        "layer": "protein",
+        "feature": "P10645",
+        "spearman_rho": -0.2187,
+        "q_value_bh": 3.47e-11,
+        "n_pairs": 1057
+      },
+      {
+        "layer": "peptide",
+        "feature": "P05060 | GYPGVQAPEDLEWER",
+        "spearman_rho": -0.2167,
+        "q_value_bh": 9.89e-09,
+        "n_pairs": 880
+      },
+      {
+        "layer": "protein",
+        "feature": "P05060",
+        "spearman_rho": -0.2155,
+        "q_value_bh": 5.38e-11,
+        "n_pairs": 1057
+      },
+      {
+        "layer": "peptide",
+        "feature": "Q14515 | DQGNQEQDPNISNGEEEEEKEPGEVGTHNDNQER",
+        "spearman_rho": -0.2129,
+        "q_value_bh": 1.43e-08,
+        "n_pairs": 888
+      }
+    ],
+    "severity_effect_rows": 10,
+    "severity_effect_significant_q05": 10
+  },
+  "sensitivity": {
+    "medication_known": {
+      "protein_visits": 450,
+      "protein_patients": 147,
+      "protein_tested": 227,
+      "protein_significant_q05": 71,
+      "peptide_visits": 450,
+      "peptide_patients": 147,
+      "peptide_tested": 968,
+      "peptide_significant_q05": 285
+    },
+    "patient_level": {
+      "protein_tested": 227,
+      "protein_significant_q05": 60,
+      "peptide_tested": 968,
+      "peptide_significant_q05": 157
+    },
+    "cluster_bootstrap": {
+      "proteins": 10,
+      "replicates": 500,
+      "seed": 42,
+      "ci_excludes_zero": 10
+    },
+    "comparison_rows": 20
+  },
+  "runtime_seconds": 33.9
+}

@@ -1,0 +1,8 @@
+file,rows,columns,column_names,fully_duplicated_rows,memory_mb,null_cells,null_cell_pct
+train_clinical_data.csv,2615,8,"visit_id,patient_id,visit_month,updrs_1,updrs_2,updrs_3,updrs_4,upd23b_clinical_state_on_medication",0,0.39,2393,11.439
+supplemental_clinical_data.csv,2223,8,"visit_id,patient_id,visit_month,updrs_1,updrs_2,updrs_3,updrs_4,upd23b_clinical_state_on_medication",0,0.33,2461,13.838
+train_proteins.csv,232741,5,"visit_id,visit_month,patient_id,UniProt,NPX",0,31.79,0,0.0
+train_peptides.csv,981834,6,"visit_id,visit_month,patient_id,UniProt,Peptide,PeptideAbundance",0,200.52,0,0.0
+test.csv,16,6,"visit_id,visit_month,patient_id,updrs_test,row_id,group_key",0,0.0,0,0.0
+test_proteins.csv,453,6,"visit_id,visit_month,patient_id,UniProt,NPX,group_key",0,0.07,0,0.0
+test_peptides.csv,2057,7,"visit_id,visit_month,patient_id,UniProt,Peptide,PeptideAbundance,group_key",0,0.44,0,0.0

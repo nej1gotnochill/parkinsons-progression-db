@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: ppdb-postgres
+    environment:
+      POSTGRES_USER: ${DB_USER:-pd_user}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-change_me}
+      POSTGRES_DB: ${DB_NAME:-parkinsons_progression}
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    volumes:
+      - ../pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-pd_user} -d ${DB_NAME:-parkinsons_progression}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10

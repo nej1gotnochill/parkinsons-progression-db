@@ -1,0 +1,16 @@
+metric,value
+patients_with_rate,248.0
+mean_slope_per_month,0.16144
+median_slope_per_month,0.07738
+sd_slope_per_month,0.29155
+q1_slope_per_month,-0.00154
+q3_slope_per_month,0.29284
+mean_slope_per_year,1.9373
+patients_with_negative_slope,63.0
+share_with_negative_slope_pct,25.4
+median_months_between_visits,6.0
+interval_count,2340.0
+baseline_updrs_median_faster_group,27.0
+baseline_updrs_median_slower_group,10.0
+mann_whitney_p_baseline_faster_vs_slower,2.124e-07
+rank_biserial_baseline_faster_vs_slower,0.3811

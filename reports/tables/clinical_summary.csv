@@ -1,0 +1,13 @@
+metric,value
+patients_in_cohort,248
+visits_in_cohort,2660
+visits_with_scores,2588
+visits_without_updrs_1_3_total,72
+median_updrs_1_3,32
+mean_updrs_1_3,33.273
+sd_updrs_1_3,23.535
+median_updrs_3,19
+mean_updrs_3,19.425
+patients_with_3plus_visits,248
+median_slope_per_month,0.077
+share_positive_slope_pct,74.600

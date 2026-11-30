@@ -1,0 +1,11 @@
+check,columns,duplicate_rows,distinct_key_combinations,total_rows,is_unique
+train_clinical: visit_id,visit_id,0,2615,2615,True
+train_clinical: patient_id+visit_month,"patient_id,visit_month",0,2615,2615,True
+supplemental_clinical: visit_id,visit_id,0,2223,2223,True
+train_proteins: visit_id+UniProt,"visit_id,UniProt",0,232741,232741,True
+train_peptides: visit_id+UniProt+Peptide,"visit_id,UniProt,Peptide",0,981834,981834,True
+train_peptides: visit_id+Peptide,"visit_id,Peptide",0,981834,981834,True
+train_proteins: UniProt (expected dup),UniProt,232741,227,232741,False
+test_clinical: row_id,row_id,0,16,16,True
+test_proteins: visit_id+UniProt,"visit_id,UniProt",0,453,453,True
+test_peptides: visit_id+UniProt+Peptide,"visit_id,UniProt,Peptide",0,2057,2057,True

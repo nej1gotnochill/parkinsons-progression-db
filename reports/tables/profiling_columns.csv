@@ -1,0 +1,47 @@
+file,column,pandas_dtype,rows,non_null,missing,missing_pct,unique,sample_values,min_len,max_len,min,q1,median,mean,q3,max,std
+train_clinical_data.csv,visit_id,string,2615,2615,0,0.0,2615,"55_0, 55_3, 55_6, 55_9, 55_12",4.0,9.0,,,,,,,
+train_clinical_data.csv,patient_id,Int64,2615,2615,0,0.0,248,,,,55.0,16574.0,29417.0,32651.7438,50611.0,65043.0,18535.7587
+train_clinical_data.csv,visit_month,Int64,2615,2615,0,0.0,17,,,,0.0,10.5,24.0,31.1908,48.0,108.0,25.1991
+train_clinical_data.csv,updrs_1,float64,2615,2614,1,0.038,32,,,,0.0,3.0,6.0,7.1106,10.0,33.0,5.526
+train_clinical_data.csv,updrs_2,float64,2615,2613,2,0.076,36,,,,0.0,1.0,5.0,6.7436,10.0,40.0,6.3232
+train_clinical_data.csv,updrs_3,float64,2615,2590,25,0.956,72,,,,0.0,6.0,19.0,19.4212,29.0,86.0,15.0003
+train_clinical_data.csv,updrs_4,float64,2615,1577,1038,39.694,19,,,,0.0,0.0,0.0,1.8618,3.0,20.0,3.0221
+train_clinical_data.csv,upd23b_clinical_state_on_medication,object,2615,1288,1327,50.746,2,"On, Off",2.0,3.0,,,,,,,
+supplemental_clinical_data.csv,visit_id,string,2223,2223,0,0.0,2223,"35_0, 35_36, 75_0, 75_36, 155_0",4.0,8.0,,,,,,,
+supplemental_clinical_data.csv,patient_id,Int64,2223,2223,0,0.0,771,,,,35.0,16703.0,32915.0,32478.0162,47243.0,65530.0,18637.5628
+supplemental_clinical_data.csv,visit_month,Int64,2223,2223,0,0.0,8,,,,0.0,0.0,6.0,12.9105,24.0,36.0,13.0605
+supplemental_clinical_data.csv,updrs_1,float64,2223,2010,213,9.582,28,,,,0.0,2.0,5.0,5.6841,8.0,27.0,4.367
+supplemental_clinical_data.csv,updrs_2,float64,2223,2009,214,9.627,29,,,,0.0,2.0,5.0,6.5077,10.0,34.0,4.9681
+supplemental_clinical_data.csv,updrs_3,float64,2223,2218,5,0.225,70,,,,0.0,14.0,22.0,22.9179,31.0,72.0,12.3426
+supplemental_clinical_data.csv,updrs_4,float64,2223,1295,928,41.745,12,,,,0.0,0.0,0.0,0.8402,0.0,12.0,1.8602
+supplemental_clinical_data.csv,upd23b_clinical_state_on_medication,object,2223,1122,1101,49.528,2,"On, Off",2.0,3.0,,,,,,,
+train_proteins.csv,visit_id,string,232741,232741,0,0.0,1113,"55_0, 1517_0, 1923_0, 2660_0, 3636_0",4.0,9.0,,,,,,,
+train_proteins.csv,visit_month,int64,232741,232741,0,0.0,15,,,,0.0,6.0,24.0,26.0992,48.0,108.0,22.8747
+train_proteins.csv,patient_id,Int64,232741,232741,0,0.0,248,,,,55.0,16566.0,29313.0,32593.8819,49995.0,65043.0,18608.4795
+train_proteins.csv,UniProt,string,232741,232741,0,0.0,227,"O00391, O00533, O00584, O14498, O14773",6.0,6.0,,,,,,,
+train_proteins.csv,NPX,float64,232741,232741,0,0.0,218795,,,,84.6082,29464.4,113556.0,2712076.9438,563894.0,613851000.0,22241547.3174
+train_peptides.csv,visit_id,string,981834,981834,0,0.0,1113,"55_0, 1517_0, 1923_0, 2660_0, 3636_0",4.0,9.0,,,,,,,
+train_peptides.csv,visit_month,int64,981834,981834,0,0.0,15,,,,0.0,6.0,24.0,26.1051,48.0,108.0,22.9139
+train_peptides.csv,patient_id,Int64,981834,981834,0,0.0,248,,,,55.0,16566.0,29313.0,32603.4654,49995.0,65043.0,18605.9344
+train_peptides.csv,UniProt,string,981834,981834,0,0.0,227,"O00391, O00533, O00584, O14498, O14773",6.0,6.0,,,,,,,
+train_peptides.csv,Peptide,string,981834,981834,0,0.0,968,"NEQEQPLGQWHLS, GNPEPTFSWTK, IEIPSSVQQVPTIIK, KPQSAVYSTGSNGILLC(UniMod_4)EAEGEPQPTIK, SMEQNGPGLEYR",7.0,87.0,,,,,,,
+train_peptides.csv,PeptideAbundance,float64,981834,981834,0,0.0,738931,,,,10.9985,28174.25,74308.3,642890.2459,221338.75,178752000.0,3377989.0926
+test.csv,visit_id,string,16,16,0,0.0,4,"3342_0, 50423_0, 3342_6, 50423_6",6.0,7.0,,,,,,,
+test.csv,visit_month,Int64,16,16,0,0.0,2,,,,0.0,0.0,3.0,3.0,6.0,6.0,3.0984
+test.csv,patient_id,Int64,16,16,0,0.0,2,,,,3342.0,3342.0,26882.5,26882.5,50423.0,50423.0,24312.5239
+test.csv,updrs_test,object,16,16,0,0.0,4,"updrs_1, updrs_2, updrs_3, updrs_4",7.0,7.0,,,,,,,
+test.csv,row_id,object,16,16,0,0.0,16,"3342_0_updrs_1, 3342_0_updrs_2, 3342_0_updrs_3, 3342_0_updrs_4, 50423_0_updrs_1",14.0,15.0,,,,,,,
+test.csv,group_key,int64,16,16,0,0.0,2,,,,0.0,0.0,3.0,3.0,6.0,6.0,3.0984
+test_proteins.csv,visit_id,string,453,453,0,0.0,2,"50423_0, 3342_6",6.0,7.0,,,,,,,
+test_proteins.csv,visit_month,int64,453,453,0,0.0,2,,,,0.0,0.0,0.0,2.9934,6.0,6.0,3.0033
+test_proteins.csv,patient_id,Int64,453,453,0,0.0,2,,,,3342.0,3342.0,50423.0,26934.4658,50423.0,50423.0,23566.4686
+test_proteins.csv,UniProt,string,453,453,0,0.0,236,"O00391, O00533, O00584, O14773, O14791",6.0,6.0,,,,,,,
+test_proteins.csv,NPX,float64,453,453,0,0.0,453,,,,2287.04,29478.8,115378.0,2962929.885,530162.0,439208000.0,25335083.3113
+test_proteins.csv,group_key,int64,453,453,0,0.0,2,,,,0.0,0.0,0.0,2.9934,6.0,6.0,3.0033
+test_peptides.csv,visit_id,string,2057,2057,0,0.0,2,"50423_0, 3342_6",6.0,7.0,,,,,,,
+test_peptides.csv,visit_month,int64,2057,2057,0,0.0,2,,,,0.0,0.0,6.0,3.0219,6.0,6.0,3.0006
+test_peptides.csv,patient_id,Int64,2057,2057,0,0.0,2,,,,3342.0,3342.0,3342.0,26710.8386,50423.0,50423.0,23545.5981
+test_peptides.csv,UniProt,string,2057,2057,0,0.0,236,"O00391, O00533, O00584, O14773, O14791",6.0,6.0,,,,,,,
+test_peptides.csv,Peptide,string,2057,2057,0,0.0,1077,"AHFSPSNIILDFPAAGSAAR, NEQEQPLGQWHLS, GNPEPTFSWTK, IEIPSSVQQVPTIIK, KPQSAVYSTGSNGILLC(UniMod_4)EAEGEPQPTIK",7.0,87.0,,,,,,,
+test_peptides.csv,PeptideAbundance,float64,2057,2057,0,0.0,2056,,,,886.086,26366.9,72914.3,652506.9969,208404.0,55622600.0,3137185.7135
+test_peptides.csv,group_key,int64,2057,2057,0,0.0,2,,,,0.0,0.0,6.0,3.0219,6.0,6.0,3.0006

@@ -1,0 +1,4 @@
+start_month,end_month,patients,mean_start,mean_end,mean_change,median_change,q1_change,q3_change
+0,6,191,28.848,34.403,5.555,4.0,-1.0,11.0
+0,12,241,23.909,27.73,3.822,2.0,-2.0,9.0
+0,24,239,23.916,28.828,4.912,2.0,-2.0,10.0

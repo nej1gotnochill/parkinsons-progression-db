@@ -1,0 +1,29 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- Environment / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Raw and derived data (do not commit the Kaggle dataset) ---
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.json
+data/processed/*.parquet
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+
+# --- PostgreSQL runtime (local docker volume) ---
+.pgdata/
+pgdata/

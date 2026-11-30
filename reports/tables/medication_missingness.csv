@@ -1,0 +1,4 @@
+medication_state,visits,patients,mean_updrs_1_3,median_updrs_1_3,mean_updrs_3
+On,767,149,43.692,40.0,24.369
+Off,513,120,49.667,47.0,30.871
+Missing,1308,215,20.734,14.0,12.037
